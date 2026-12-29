@@ -2,7 +2,7 @@
   "provider": "The Odds API",
   "market": "1X2 (h2h)",
   "region": "fr",
-  "generated_at": "2026-12-28T19:11:13Z",
+  "generated_at": "2026-12-29T16:36:29Z",
   "matches": [
     {
       "event_id": "c44277ff0597923c6275930c59af3302",
@@ -11,7 +11,7 @@
       "away": "Marseille",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 2.57,
         "px": 3.4,
@@ -26,11 +26,11 @@
       "away": "Nice",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.86,
-        "px": 3.6,
-        "p2": 3.5
+        "p1": 1.87,
+        "px": 3.63,
+        "p2": 3.47
       },
       "league": "Ligue 1"
     },
@@ -41,7 +41,7 @@
       "away": "Angers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.45,
         "px": 4.35,
@@ -56,7 +56,7 @@
       "away": "Auxerre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.67,
         "px": 3.55,
@@ -71,11 +71,11 @@
       "away": "Rennes",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 3.42,
+        "p1": 3.38,
         "px": 3.65,
-        "p2": 1.87
+        "p2": 1.89
       },
       "league": "Ligue 1"
     },
@@ -86,11 +86,11 @@
       "away": "Lyon",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 3.73,
+        "p1": 3.7,
         "px": 3.4,
-        "p2": 1.86
+        "p2": 1.87
       },
       "league": "Ligue 1"
     },
@@ -101,7 +101,7 @@
       "away": "Le Havre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.31,
         "px": 5.0,
@@ -116,11 +116,11 @@
       "away": "Strasbourg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.87,
-        "px": 3.38,
-        "p2": 3.73
+        "px": 3.4,
+        "p2": 3.7
       },
       "league": "Ligue 1"
     },
@@ -131,10 +131,10 @@
       "away": "Paris Saint Germain",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 4.55,
-        "px": 4.35,
+        "px": 4.3,
         "p2": 1.54
       },
       "league": "Ligue 1"
@@ -146,10 +146,10 @@
       "away": "Lille",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 2.12,
-        "px": 3.15,
+        "p1": 2.1,
+        "px": 3.2,
         "p2": 2.85
       },
       "league": "Ligue 1"
@@ -161,7 +161,7 @@
       "away": "Paris Saint Germain",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 10.25,
         "px": 6.25,
@@ -176,7 +176,7 @@
       "away": "Troyes",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 2.45,
         "px": 3.28,
@@ -191,7 +191,7 @@
       "away": "Le Havre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.42,
         "px": 4.2,
@@ -206,10 +206,10 @@
       "away": "Le Mans FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.61,
-        "px": 3.53,
+        "px": 3.55,
         "p2": 4.2
       },
       "league": "Ligue 1"
@@ -221,11 +221,11 @@
       "away": "RC Lens",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.95,
+        "p1": 1.96,
         "px": 3.53,
-        "p2": 2.92
+        "p2": 2.88
       },
       "league": "Ligue 1"
     },
@@ -236,11 +236,11 @@
       "away": "Toulouse",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.58,
         "px": 3.78,
-        "p2": 4.1
+        "p2": 4.15
       },
       "league": "Ligue 1"
     },
@@ -251,11 +251,11 @@
       "away": "Brest",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.53,
         "px": 3.8,
-        "p2": 4.5
+        "p2": 4.45
       },
       "league": "Ligue 1"
     },
@@ -266,9 +266,9 @@
       "away": "Lorient",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:07:04Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.72,
+        "p1": 1.71,
         "px": 3.35,
         "p2": 3.88
       },
@@ -281,7 +281,7 @@
       "away": "Boulogne",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 2.25,
         "px": 3.13,
@@ -296,7 +296,7 @@
       "away": "Pau FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 2.98,
         "px": 3.1,
@@ -311,7 +311,7 @@
       "away": "Nantes",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 2.72,
         "px": 3.12,
@@ -326,7 +326,7 @@
       "away": "Sochaux",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 2.3,
         "px": 2.93,
@@ -341,7 +341,7 @@
       "away": "Guingamp",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 1.88,
         "px": 3.27,
@@ -356,7 +356,7 @@
       "away": "Red Star",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 2.4,
         "px": 3.33,
@@ -371,7 +371,7 @@
       "away": "Saint Etienne",
       "bookmaker": "Winamax (FR)",
       "bookmaker_key": "winamax_fr",
-      "updated_at": "2026-12-28T19:10:53Z",
+      "updated_at": "2026-12-29T16:35:44Z",
       "odds": {
         "p1": 4.0,
         "px": 3.45,
@@ -386,7 +386,7 @@
       "away": "Nancy",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:57Z",
+      "updated_at": "2026-12-29T16:34:19Z",
       "odds": {
         "p1": 3.0,
         "px": 3.2,
@@ -401,11 +401,11 @@
       "away": "Stade Lavallois",
       "bookmaker": "Winamax (FR)",
       "bookmaker_key": "winamax_fr",
-      "updated_at": "2026-12-28T19:10:54Z",
+      "updated_at": "2026-12-29T16:35:44Z",
       "odds": {
-        "p1": 1.6,
-        "px": 3.6,
-        "p2": 3.75
+        "p1": 1.68,
+        "px": 3.55,
+        "p2": 3.5
       },
       "league": "Ligue 2"
     },
@@ -416,7 +416,7 @@
       "away": "Genoa",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 2.53,
         "px": 2.93,
@@ -431,10 +431,10 @@
       "away": "Lazio",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 3.3,
-        "px": 3.7,
+        "p1": 3.28,
+        "px": 3.73,
         "p2": 1.9
       },
       "league": "Serie A"
@@ -446,7 +446,7 @@
       "away": "Venezia",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 2.17,
         "px": 3.2,
@@ -461,11 +461,11 @@
       "away": "Frosinone",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 1.37,
-        "px": 5.4,
-        "p2": 5.5
+        "p1": 1.38,
+        "px": 5.25,
+        "p2": 5.4
       },
       "league": "Serie A"
     },
@@ -476,11 +476,11 @@
       "away": "AC Milan",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 4.5,
-        "px": 3.68,
-        "p2": 1.65
+        "px": 3.73,
+        "p2": 1.64
       },
       "league": "Serie A"
     },
@@ -491,7 +491,7 @@
       "away": "Sassuolo",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 1.19,
         "px": 6.5,
@@ -506,7 +506,7 @@
       "away": "Atalanta BC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 3.2,
         "px": 3.53,
@@ -521,7 +521,7 @@
       "away": "Lecce",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 1.23,
         "px": 5.75,
@@ -536,7 +536,7 @@
       "away": "Napoli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 6.6,
         "px": 4.65,
@@ -551,11 +551,11 @@
       "away": "Juventus",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 3.83,
-        "px": 3.27,
-        "p2": 1.88
+        "p1": 3.6,
+        "px": 3.22,
+        "p2": 1.95
       },
       "league": "Serie A"
     },
@@ -566,7 +566,7 @@
       "away": "AS Roma",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 5.4,
         "px": 4.4,
@@ -581,11 +581,11 @@
       "away": "Monza",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 2.23,
+        "p1": 2.22,
         "px": 3.25,
-        "p2": 2.9
+        "p2": 2.93
       },
       "league": "Serie A"
     },
@@ -596,11 +596,11 @@
       "away": "Fiorentina",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 1.68,
-        "px": 3.65,
-        "p2": 3.98
+        "px": 3.73,
+        "p2": 4.25
       },
       "league": "Serie A"
     },
@@ -611,11 +611,11 @@
       "away": "Torino",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 1.43,
-        "px": 4.05,
-        "p2": 5.9
+        "p1": 1.45,
+        "px": 4.15,
+        "p2": 6.0
       },
       "league": "Serie A"
     },
@@ -626,11 +626,11 @@
       "away": "Bologna",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 2.17,
-        "px": 3.55,
-        "p2": 2.67
+        "p1": 2.22,
+        "px": 3.6,
+        "p2": 2.7
       },
       "league": "Serie A"
     },
@@ -641,11 +641,11 @@
       "away": "Parma",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 1.89,
-        "px": 3.3,
-        "p2": 3.48
+        "p1": 1.94,
+        "px": 3.32,
+        "p2": 3.53
       },
       "league": "Serie A"
     },
@@ -656,7 +656,7 @@
       "away": "Como",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 2.95,
         "px": 3.63,
@@ -671,11 +671,11 @@
       "away": "Inter Milan",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 2.52,
+        "p1": 2.53,
         "px": 3.6,
-        "p2": 2.25
+        "p2": 2.23
       },
       "league": "Serie A"
     },
@@ -686,11 +686,11 @@
       "away": "Udinese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
-        "p1": 2.1,
+        "p1": 2.08,
         "px": 3.3,
-        "p2": 2.95
+        "p2": 2.97
       },
       "league": "Serie A"
     },
@@ -701,7 +701,7 @@
       "away": "Cagliari",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:08Z",
+      "updated_at": "2026-12-29T16:34:40Z",
       "odds": {
         "p1": 1.34,
         "px": 4.5,
@@ -716,7 +716,7 @@
       "away": "Benevento",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 2.48,
         "px": 3.03,
@@ -731,7 +731,7 @@
       "away": "Carrarese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 1.77,
         "px": 3.07,
@@ -746,11 +746,11 @@
       "away": "Modena",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
-        "p1": 3.12,
+        "p1": 3.28,
         "px": 2.77,
-        "p2": 2.0
+        "p2": 1.94
       },
       "league": "Serie B"
     },
@@ -761,7 +761,7 @@
       "away": "Cremonese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 3.43,
         "px": 2.72,
@@ -776,11 +776,11 @@
       "away": "Sampdoria",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
-        "p1": 2.68,
-        "px": 2.95,
-        "p2": 2.13
+        "p1": 2.73,
+        "px": 2.92,
+        "p2": 2.12
       },
       "league": "Serie B"
     },
@@ -791,7 +791,7 @@
       "away": "Virtus Entella",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 2.6,
         "px": 2.82,
@@ -806,7 +806,7 @@
       "away": "Empoli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 1.16,
         "px": 5.25,
@@ -821,7 +821,7 @@
       "away": "Hellas Verona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 4.15,
         "px": 3.28,
@@ -836,7 +836,7 @@
       "away": "US Catanzaro 1929",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 1.69,
         "px": 3.12,
@@ -851,7 +851,7 @@
       "away": "Avellino",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:08Z",
+      "updated_at": "2026-12-29T16:35:58Z",
       "odds": {
         "p1": 1.69,
         "px": 3.4,
@@ -866,7 +866,7 @@
       "away": "FSV Mainz 05",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.58,
         "px": 3.98,
@@ -881,7 +881,7 @@
       "away": "SC Freiburg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 2.85,
         "px": 3.38,
@@ -896,11 +896,11 @@
       "away": "Augsburg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 1.77,
+        "p1": 1.75,
         "px": 4.05,
-        "p2": 3.27
+        "p2": 3.3
       },
       "league": "Bundesliga"
     },
@@ -911,7 +911,7 @@
       "away": "FC Schalke 04",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.51,
         "px": 4.2,
@@ -926,7 +926,7 @@
       "away": "Elversberg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.59,
         "px": 4.2,
@@ -941,11 +941,11 @@
       "away": "RB Leipzig",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 4.95,
-        "px": 4.75,
-        "p2": 1.41
+        "p1": 5.1,
+        "px": 4.8,
+        "p2": 1.39
       },
       "league": "Bundesliga"
     },
@@ -956,7 +956,7 @@
       "away": "Bayern Munich",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 6.5,
         "px": 5.5,
@@ -971,7 +971,7 @@
       "away": "Union Berlin",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.51,
         "px": 4.1,
@@ -986,11 +986,11 @@
       "away": "Bayer Leverkusen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 5.25,
-        "px": 4.7,
-        "p2": 1.39
+        "p1": 5.4,
+        "px": 4.75,
+        "p2": 1.38
       },
       "league": "Bundesliga"
     },
@@ -1001,11 +1001,11 @@
       "away": "VfB Stuttgart",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 1.63,
-        "px": 4.35,
-        "p2": 3.63
+        "p1": 1.61,
+        "px": 4.4,
+        "p2": 3.68
       },
       "league": "Bundesliga"
     },
@@ -1016,11 +1016,11 @@
       "away": "Borussia Dortmund",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 3.1,
-        "px": 3.63,
-        "p2": 1.85
+        "p1": 3.12,
+        "px": 3.7,
+        "p2": 1.89
       },
       "league": "Bundesliga"
     },
@@ -1031,11 +1031,11 @@
       "away": "Borussia Monchengladbach",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 1.61,
-        "px": 3.98,
-        "p2": 3.73
+        "p1": 1.64,
+        "px": 4.05,
+        "p2": 3.8
       },
       "league": "Bundesliga"
     },
@@ -1046,11 +1046,11 @@
       "away": "TSG Hoffenheim",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
-        "p1": 2.38,
-        "px": 3.45,
-        "p2": 2.32
+        "p1": 2.48,
+        "px": 3.53,
+        "p2": 2.3
       },
       "league": "Bundesliga"
     },
@@ -1061,7 +1061,7 @@
       "away": "Eintracht Frankfurt",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 2.28,
         "px": 3.58,
@@ -1076,7 +1076,7 @@
       "away": "Bayer Leverkusen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.57,
         "px": 4.25,
@@ -1091,7 +1091,7 @@
       "away": "Hamburger SV",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 1.37,
         "px": 4.15,
@@ -1106,7 +1106,7 @@
       "away": "SC Paderborn",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 2.2,
         "px": 3.38,
@@ -1121,7 +1121,7 @@
       "away": "Werder Bremen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:09:07Z",
+      "updated_at": "2026-12-29T16:34:14Z",
       "odds": {
         "p1": 2.28,
         "px": 3.37,
@@ -1136,7 +1136,7 @@
       "away": "Hannover 96",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.91,
         "px": 3.23,
@@ -1151,7 +1151,7 @@
       "away": "Karlsruher SC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.87,
         "px": 3.5,
@@ -1166,7 +1166,7 @@
       "away": "1. FC Heidenheim",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.67,
         "px": 3.7,
@@ -1181,7 +1181,7 @@
       "away": "FC St. Pauli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 2.7,
         "px": 3.28,
@@ -1196,7 +1196,7 @@
       "away": "VfL Bochum",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 2.08,
         "px": 3.37,
@@ -1211,7 +1211,7 @@
       "away": "1. FC Nürnberg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.36,
         "px": 4.8,
@@ -1226,7 +1226,7 @@
       "away": "FC Energie Cottbus",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.4,
         "px": 4.5,
@@ -1241,7 +1241,7 @@
       "away": "SV Darmstadt 98",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:55Z",
+      "updated_at": "2026-12-29T16:36:19Z",
       "odds": {
         "p1": 1.9,
         "px": 3.37,
@@ -1256,7 +1256,7 @@
       "away": "Atlético Madrid",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 4.35,
         "px": 3.78,
@@ -1271,7 +1271,7 @@
       "away": "Valencia",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 2.38,
         "px": 3.25,
@@ -1286,11 +1286,11 @@
       "away": "CA Osasuna",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 1.6,
-        "px": 3.95,
-        "p2": 4.55
+        "p1": 1.58,
+        "px": 4.0,
+        "p2": 4.6
       },
       "league": "La Liga"
     },
@@ -1301,10 +1301,10 @@
       "away": "Barcelona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 11.0,
-        "px": 7.0,
+        "p1": 11.25,
+        "px": 7.25,
         "p2": 1.15
       },
       "league": "La Liga"
@@ -1316,11 +1316,11 @@
       "away": "Sevilla",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 1.86,
-        "px": 3.65,
-        "p2": 3.47
+        "p1": 1.8,
+        "px": 3.73,
+        "p2": 3.6
       },
       "league": "La Liga"
     },
@@ -1331,11 +1331,11 @@
       "away": "Getafe",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 1.08,
-        "px": 8.5,
-        "p2": 18.75
+        "p1": 1.07,
+        "px": 8.75,
+        "p2": 19.75
       },
       "league": "La Liga"
     },
@@ -1346,11 +1346,11 @@
       "away": "Athletic Bilbao",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 3.95,
+        "p1": 4.05,
         "px": 4.0,
-        "p2": 1.67
+        "p2": 1.65
       },
       "league": "La Liga"
     },
@@ -1361,11 +1361,11 @@
       "away": "Elche CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 2.4,
+        "p1": 2.37,
         "px": 3.43,
-        "p2": 2.55
+        "p2": 2.58
       },
       "league": "La Liga"
     },
@@ -1376,11 +1376,11 @@
       "away": "Deportivo La Coruña",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.83,
         "px": 3.38,
-        "p2": 3.88
+        "p2": 3.9
       },
       "league": "La Liga"
     },
@@ -1391,11 +1391,11 @@
       "away": "Alavés",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.62,
         "px": 3.93,
-        "p2": 4.35
+        "p2": 4.4
       },
       "league": "La Liga"
     },
@@ -1406,11 +1406,11 @@
       "away": "Getafe",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 2.25,
+        "p1": 2.22,
         "px": 3.02,
-        "p2": 2.92
+        "p2": 2.95
       },
       "league": "La Liga"
     },
@@ -1421,7 +1421,7 @@
       "away": "Real Racing Club de Santander",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.17,
         "px": 6.4,
@@ -1436,7 +1436,7 @@
       "away": "Rayo Vallecano",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 2.2,
         "px": 3.18,
@@ -1451,7 +1451,7 @@
       "away": "Levante",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.05,
         "px": 9.25,
@@ -1466,10 +1466,10 @@
       "away": "Real Sociedad",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 2.23,
-        "px": 3.3,
+        "p1": 2.22,
+        "px": 3.33,
         "p2": 2.72
       },
       "league": "La Liga"
@@ -1481,7 +1481,7 @@
       "away": "Real Betis",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 2.83,
         "px": 3.33,
@@ -1496,7 +1496,7 @@
       "away": "Málaga",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.57,
         "px": 3.65,
@@ -1511,7 +1511,7 @@
       "away": "Villarreal",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.85,
         "px": 3.6,
@@ -1526,11 +1526,11 @@
       "away": "Barcelona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
-        "p1": 7.75,
-        "px": 5.75,
-        "p2": 1.22
+        "p1": 8.25,
+        "px": 5.9,
+        "p2": 1.21
       },
       "league": "La Liga"
     },
@@ -1541,7 +1541,7 @@
       "away": "Celta Vigo",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:03Z",
+      "updated_at": "2026-12-29T16:35:43Z",
       "odds": {
         "p1": 1.83,
         "px": 3.27,
@@ -1556,7 +1556,7 @@
       "away": "Real Sociedad B",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 1.5,
         "px": 3.65,
@@ -1571,11 +1571,11 @@
       "away": "Sabadell FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
-        "p1": 1.7,
-        "px": 3.17,
-        "p2": 3.63
+        "p1": 1.72,
+        "px": 3.25,
+        "p2": 3.7
       },
       "league": "La Liga 2"
     },
@@ -1586,7 +1586,7 @@
       "away": "Burgos CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 1.71,
         "px": 3.27,
@@ -1601,11 +1601,11 @@
       "away": "Almería",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
-        "p1": 2.33,
-        "px": 2.97,
-        "p2": 2.53
+        "p1": 2.37,
+        "px": 2.98,
+        "p2": 2.5
       },
       "league": "La Liga 2"
     },
@@ -1616,11 +1616,11 @@
       "away": "Andorra CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
-        "p1": 1.6,
-        "px": 3.78,
-        "p2": 3.68
+        "p1": 1.67,
+        "px": 3.53,
+        "p2": 3.58
       },
       "league": "La Liga 2"
     },
@@ -1631,7 +1631,7 @@
       "away": "Albacete",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 2.3,
         "px": 3.05,
@@ -1646,7 +1646,7 @@
       "away": "CD Castellón",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 3.7,
         "px": 3.27,
@@ -1661,7 +1661,7 @@
       "away": "Tenerife",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 1.93,
         "px": 3.0,
@@ -1676,11 +1676,11 @@
       "away": "Sporting Gijón",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
-        "p1": 1.64,
-        "px": 3.3,
-        "p2": 4.1
+        "p1": 1.63,
+        "px": 3.25,
+        "p2": 4.2
       },
       "league": "La Liga 2"
     },
@@ -1691,11 +1691,11 @@
       "away": "Celta Fortuna",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 1.55,
-        "px": 3.45,
-        "p2": 4.45
+        "px": 3.58,
+        "p2": 4.25
       },
       "league": "La Liga 2"
     },
@@ -1706,11 +1706,11 @@
       "away": "AD Ceuta FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:08:10Z",
+      "updated_at": "2026-12-29T16:34:27Z",
       "odds": {
         "p1": 1.53,
-        "px": 3.47,
-        "p2": 4.2
+        "px": 3.53,
+        "p2": 4.5
       },
       "league": "La Liga 2"
     },
@@ -1721,11 +1721,11 @@
       "away": "Brighton and Hove Albion",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 2.8,
-        "px": 3.35,
-        "p2": 2.35
+        "p1": 3.05,
+        "px": 3.43,
+        "p2": 2.27
       },
       "league": "Premier League"
     },
@@ -1736,10 +1736,10 @@
       "away": "Leeds United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 4.25,
-        "px": 3.47,
+        "p1": 4.5,
+        "px": 3.55,
         "p2": 1.8
       },
       "league": "Premier League"
@@ -1751,11 +1751,11 @@
       "away": "Manchester City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 4.8,
-        "px": 4.1,
-        "p2": 1.59
+        "p1": 5.1,
+        "px": 4.3,
+        "p2": 1.58
       },
       "league": "Premier League"
     },
@@ -1766,11 +1766,11 @@
       "away": "Arsenal",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 5.75,
-        "px": 4.2,
-        "p2": 1.45
+        "p1": 6.1,
+        "px": 4.35,
+        "p2": 1.46
       },
       "league": "Premier League"
     },
@@ -1781,11 +1781,11 @@
       "away": "Bournemouth",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 3.22,
-        "px": 3.55,
-        "p2": 1.97
+        "p1": 3.43,
+        "px": 3.68,
+        "p2": 1.93
       },
       "league": "Premier League"
     },
@@ -1796,11 +1796,11 @@
       "away": "Brentford",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 3.93,
-        "px": 3.78,
-        "p2": 1.72
+        "p1": 4.1,
+        "px": 3.95,
+        "p2": 1.71
       },
       "league": "Premier League"
     },
@@ -1811,10 +1811,10 @@
       "away": "Sunderland",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 1.51,
-        "px": 4.15,
+        "p1": 1.54,
+        "px": 4.25,
         "p2": 5.1
       },
       "league": "Premier League"
@@ -1826,11 +1826,11 @@
       "away": "Nottingham Forest",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 2.02,
-        "px": 3.38,
-        "p2": 3.22
+        "p1": 2.03,
+        "px": 3.47,
+        "p2": 3.35
       },
       "league": "Premier League"
     },
@@ -1841,11 +1841,11 @@
       "away": "Liverpool",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 2.47,
-        "px": 3.7,
-        "p2": 2.35
+        "p1": 2.52,
+        "px": 3.8,
+        "p2": 2.38
       },
       "league": "Premier League"
     },
@@ -1856,11 +1856,11 @@
       "away": "Chelsea",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 4.9,
+        "p1": 4.75,
         "px": 4.2,
-        "p2": 1.52
+        "p2": 1.59
       },
       "league": "Premier League"
     },
@@ -1871,7 +1871,7 @@
       "away": "Everton",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.85,
         "px": 3.28,
@@ -1886,10 +1886,10 @@
       "away": "Manchester United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.62,
-        "px": 3.98,
+        "px": 4.0,
         "p2": 4.3
       },
       "league": "Premier League"
@@ -1901,7 +1901,7 @@
       "away": "Ipswich Town",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.16,
         "px": 6.6,
@@ -1916,10 +1916,10 @@
       "away": "Crystal Palace",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.58,
-        "px": 4.05,
+        "px": 4.0,
         "p2": 4.6
       },
       "league": "Premier League"
@@ -1931,7 +1931,7 @@
       "away": "Coventry City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.22,
         "px": 6.1,
@@ -1946,11 +1946,11 @@
       "away": "Fulham",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.84,
-        "px": 3.43,
-        "p2": 3.78
+        "px": 3.4,
+        "p2": 3.83
       },
       "league": "Premier League"
     },
@@ -1961,11 +1961,11 @@
       "away": "Hull City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 1.98,
+        "p1": 2.0,
         "px": 3.17,
-        "p2": 3.58
+        "p2": 3.53
       },
       "league": "Premier League"
     },
@@ -1976,7 +1976,7 @@
       "away": "Aston Villa",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 2.12,
         "px": 3.48,
@@ -1991,11 +1991,11 @@
       "away": "Newcastle United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
-        "p1": 1.74,
-        "px": 3.8,
-        "p2": 3.8
+        "p1": 1.75,
+        "px": 3.78,
+        "p2": 3.78
       },
       "league": "Premier League"
     },
@@ -2006,7 +2006,7 @@
       "away": "Tottenham Hotspur",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:11:01Z",
+      "updated_at": "2026-12-29T16:34:41Z",
       "odds": {
         "p1": 1.57,
         "px": 4.2,
@@ -2021,11 +2021,11 @@
       "away": "Blackburn Rovers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.69,
-        "px": 3.4,
-        "p2": 4.25
+        "p1": 1.78,
+        "px": 3.27,
+        "p2": 4.3
       },
       "league": "Championship"
     },
@@ -2036,11 +2036,11 @@
       "away": "Bolton Wanderers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.33,
+        "p1": 1.37,
         "px": 4.85,
-        "p2": 6.25
+        "p2": 6.1
       },
       "league": "Championship"
     },
@@ -2051,11 +2051,11 @@
       "away": "Stoke City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 2.9,
-        "px": 3.15,
-        "p2": 2.18
+        "p1": 2.97,
+        "px": 3.25,
+        "p2": 2.2
       },
       "league": "Championship"
     },
@@ -2066,11 +2066,11 @@
       "away": "Lincoln City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 2.13,
-        "px": 3.2,
-        "p2": 2.95
+        "p1": 2.25,
+        "px": 3.27,
+        "p2": 2.85
       },
       "league": "Championship"
     },
@@ -2081,10 +2081,10 @@
       "away": "Charlton Athletic",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.45,
-        "px": 4.15,
+        "p1": 1.48,
+        "px": 4.2,
         "p2": 5.25
       },
       "league": "Championship"
@@ -2096,11 +2096,11 @@
       "away": "Sheffield United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 3.03,
-        "px": 3.18,
-        "p2": 2.1
+        "p1": 3.15,
+        "px": 3.23,
+        "p2": 2.12
       },
       "league": "Championship"
     },
@@ -2111,11 +2111,11 @@
       "away": "Portsmouth",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.96,
-        "px": 3.2,
-        "p2": 3.37
+        "p1": 1.77,
+        "px": 3.42,
+        "p2": 4.15
       },
       "league": "Championship"
     },
@@ -2126,11 +2126,11 @@
       "away": "Preston North End",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.31,
-        "px": 4.55,
-        "p2": 7.25
+        "p1": 1.36,
+        "px": 4.6,
+        "p2": 6.9
       },
       "league": "Championship"
     },
@@ -2141,11 +2141,11 @@
       "away": "Queens Park Rangers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 2.05,
-        "px": 3.37,
-        "p2": 2.97
+        "p1": 1.87,
+        "px": 3.6,
+        "p2": 3.47
       },
       "league": "Championship"
     },
@@ -2156,11 +2156,11 @@
       "away": "Wolverhampton Wanderers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 5.25,
-        "px": 4.0,
-        "p2": 1.47
+        "p1": 4.6,
+        "px": 3.9,
+        "p2": 1.6
       },
       "league": "Championship"
     },
@@ -2171,11 +2171,11 @@
       "away": "Cardiff City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 1.76,
-        "px": 3.75,
-        "p2": 3.53
+        "p1": 1.86,
+        "px": 4.0,
+        "p2": 3.2
       },
       "league": "Championship"
     },
@@ -2186,11 +2186,11 @@
       "away": "West Ham United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
-        "p1": 2.5,
-        "px": 3.53,
-        "p2": 2.3
+        "p1": 2.37,
+        "px": 3.55,
+        "p2": 2.52
       },
       "league": "Championship"
     },
@@ -2201,7 +2201,7 @@
       "away": "Wolverhampton Wanderers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 3.95,
         "px": 3.5,
@@ -2216,7 +2216,7 @@
       "away": "Portsmouth",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.64,
         "px": 3.27,
@@ -2231,7 +2231,7 @@
       "away": "Blackburn Rovers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.95,
         "px": 3.2,
@@ -2246,7 +2246,7 @@
       "away": "Bolton Wanderers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.69,
         "px": 3.32,
@@ -2261,7 +2261,7 @@
       "away": "West Ham United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 4.6,
         "px": 3.65,
@@ -2276,7 +2276,7 @@
       "away": "Cardiff City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.67,
         "px": 3.85,
@@ -2291,7 +2291,7 @@
       "away": "Charlton Athletic",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.55,
         "px": 3.63,
@@ -2306,7 +2306,7 @@
       "away": "Lincoln City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.49,
         "px": 3.83,
@@ -2321,7 +2321,7 @@
       "away": "Preston North End",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.17,
         "px": 5.6,
@@ -2336,7 +2336,7 @@
       "away": "Queens Park Rangers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 3.25,
         "px": 3.32,
@@ -2351,7 +2351,7 @@
       "away": "Stoke City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 1.72,
         "px": 3.15,
@@ -2366,7 +2366,7 @@
       "away": "Sheffield United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2026-12-28T19:10:14Z",
+      "updated_at": "2026-12-29T16:34:17Z",
       "odds": {
         "p1": 2.57,
         "px": 3.2,
