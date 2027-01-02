@@ -2,23 +2,8 @@
   "provider": "The Odds API",
   "market": "1X2 (h2h)",
   "region": "fr",
-  "generated_at": "2027-01-02T15:26:13Z",
+  "generated_at": "2027-01-02T20:15:06Z",
   "matches": [
-    {
-      "event_id": "c44277ff0597923c6275930c59af3302",
-      "commence_time": "2027-01-02T16:00:00Z",
-      "home": "Brest",
-      "away": "Marseille",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
-      "odds": {
-        "p1": 2.9,
-        "px": 3.58,
-        "p2": 2.28
-      },
-      "league": "Ligue 1"
-    },
     {
       "event_id": "21f498137d04d93d35bf418f2a99467a",
       "commence_time": "2027-01-02T20:00:00Z",
@@ -26,11 +11,11 @@
       "away": "Nice",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 2.03,
-        "px": 3.6,
-        "p2": 3.45
+        "p1": 2.13,
+        "px": 3.17,
+        "p2": 3.22
       },
       "league": "Ligue 1"
     },
@@ -41,11 +26,11 @@
       "away": "Angers",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 1.5,
-        "px": 4.6,
-        "p2": 5.6
+        "p1": 1.59,
+        "px": 3.65,
+        "p2": 4.75
       },
       "league": "Ligue 1"
     },
@@ -56,11 +41,11 @@
       "away": "Auxerre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 1.62,
-        "px": 3.8,
-        "p2": 5.5
+        "p1": 1.23,
+        "px": 5.5,
+        "p2": 11.0
       },
       "league": "Ligue 1"
     },
@@ -71,11 +56,11 @@
       "away": "Rennes",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 3.43,
-        "px": 3.9,
-        "p2": 1.95
+        "p1": 3.9,
+        "px": 3.7,
+        "p2": 1.7
       },
       "league": "Ligue 1"
     },
@@ -86,11 +71,11 @@
       "away": "Lyon",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 3.73,
+        "p1": 3.7,
         "px": 3.43,
-        "p2": 1.92
+        "p2": 1.93
       },
       "league": "Ligue 1"
     },
@@ -101,9 +86,9 @@
       "away": "Le Havre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 1.31,
+        "p1": 1.32,
         "px": 5.25,
         "p2": 7.75
       },
@@ -116,10 +101,10 @@
       "away": "Strasbourg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 1.85,
-        "px": 3.47,
+        "px": 3.48,
         "p2": 3.95
       },
       "league": "Ligue 1"
@@ -131,7 +116,7 @@
       "away": "Paris Saint Germain",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 4.9,
         "px": 4.5,
@@ -146,7 +131,7 @@
       "away": "Lille",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 2.12,
         "px": 3.27,
@@ -161,7 +146,7 @@
       "away": "Paris Saint Germain",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 10.75,
         "px": 6.5,
@@ -176,7 +161,7 @@
       "away": "Troyes",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 2.55,
         "px": 3.33,
@@ -191,7 +176,7 @@
       "away": "Le Havre",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 1.45,
         "px": 4.2,
@@ -206,7 +191,7 @@
       "away": "Le Mans FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 1.64,
         "px": 3.6,
@@ -221,7 +206,7 @@
       "away": "RC Lens",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 2.02,
         "px": 3.6,
@@ -236,7 +221,7 @@
       "away": "Toulouse",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
         "p1": 1.6,
         "px": 3.85,
@@ -251,11 +236,11 @@
       "away": "Brest",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 1.54,
-        "px": 3.78,
-        "p2": 4.4
+        "p1": 1.57,
+        "px": 3.88,
+        "p2": 4.45
       },
       "league": "Ligue 1"
     },
@@ -266,103 +251,13 @@
       "away": "Lorient",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:13:33Z",
       "odds": {
-        "p1": 1.71,
-        "px": 3.35,
-        "p2": 3.88
+        "p1": 1.74,
+        "px": 3.4,
+        "p2": 3.95
       },
       "league": "Ligue 1"
-    },
-    {
-      "event_id": "d8051bb907b9f11955ff821b81bfe3d8",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "USL Dunkerque",
-      "away": "Boulogne",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 2.7,
-        "px": 3.13,
-        "p2": 2.43
-      },
-      "league": "Ligue 2"
-    },
-    {
-      "event_id": "9027e1f325e60469973013606934fe95",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "Clermont",
-      "away": "Pau FC",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 2.72,
-        "px": 3.17,
-        "p2": 2.4
-      },
-      "league": "Ligue 2"
-    },
-    {
-      "event_id": "dfb7f9c3ba3d6e3293e6efd9f2b99f39",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "Dijon",
-      "away": "Nantes",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 2.47,
-        "px": 3.25,
-        "p2": 2.58
-      },
-      "league": "Ligue 2"
-    },
-    {
-      "event_id": "4bd66ae5f4eab058b126a6429c2a429f",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "Grenoble",
-      "away": "Sochaux",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 2.5,
-        "px": 3.0,
-        "p2": 2.72
-      },
-      "league": "Ligue 2"
-    },
-    {
-      "event_id": "24b0001e0f61d0669a43906bf86fe4ee",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "Montpellier",
-      "away": "Guingamp",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 1.87,
-        "px": 3.38,
-        "p2": 3.73
-      },
-      "league": "Ligue 2"
-    },
-    {
-      "event_id": "7d56b8bc009bdf006441f03ecab8da12",
-      "commence_time": "2027-01-02T18:00:00Z",
-      "home": "Rodez AF",
-      "away": "Red Star",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
-      "odds": {
-        "p1": 2.4,
-        "px": 3.38,
-        "p2": 2.57
-      },
-      "league": "Ligue 2"
     },
     {
       "event_id": "476ca2cc027a0fbe34604c10fa391bc3",
@@ -371,7 +266,7 @@
       "away": "Saint Etienne",
       "bookmaker": "Winamax (FR)",
       "bookmaker_key": "winamax_fr",
-      "updated_at": "2027-01-02T15:25:38Z",
+      "updated_at": "2027-01-02T20:14:50Z",
       "odds": {
         "p1": 4.0,
         "px": 3.55,
@@ -386,10 +281,10 @@
       "away": "Nancy",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:26:09Z",
+      "updated_at": "2027-01-02T20:14:58Z",
       "odds": {
-        "p1": 3.0,
-        "px": 3.2,
+        "p1": 3.02,
+        "px": 3.23,
         "p2": 2.12
       },
       "league": "Ligue 2"
@@ -401,7 +296,7 @@
       "away": "Stade Lavallois",
       "bookmaker": "Winamax (FR)",
       "bookmaker_key": "winamax_fr",
-      "updated_at": "2027-01-02T15:25:38Z",
+      "updated_at": "2027-01-02T20:14:50Z",
       "odds": {
         "p1": 1.64,
         "px": 3.55,
@@ -410,62 +305,17 @@
       "league": "Ligue 2"
     },
     {
-      "event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
-      "commence_time": "2027-01-02T14:00:00Z",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "bookmaker": "Winamax (FR)",
-      "bookmaker_key": "winamax_fr",
-      "updated_at": "2027-01-02T15:24:45Z",
-      "odds": {
-        "p1": 1.01,
-        "px": 29.0,
-        "p2": 70.0
-      },
-      "league": "Serie A"
-    },
-    {
-      "event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
-      "commence_time": "2027-01-02T14:00:00Z",
-      "home": "Torino",
-      "away": "Venezia",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
-      "odds": {
-        "p1": 2.95,
-        "px": 1.97,
-        "p2": 3.9
-      },
-      "league": "Serie A"
-    },
-    {
-      "event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
-      "commence_time": "2027-01-02T17:00:00Z",
-      "home": "AS Roma",
-      "away": "Frosinone",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
-      "odds": {
-        "p1": 1.39,
-        "px": 5.75,
-        "p2": 6.0
-      },
-      "league": "Serie A"
-    },
-    {
       "event_id": "c56867f3f674ea9250a42bfb53903091",
       "commence_time": "2027-01-02T19:45:00Z",
       "home": "Monza",
       "away": "AC Milan",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 4.0,
-        "px": 3.6,
-        "p2": 1.88
+        "p1": 8.25,
+        "px": 4.1,
+        "p2": 1.36
       },
       "league": "Serie A"
     },
@@ -476,10 +326,10 @@
       "away": "Sassuolo",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 1.22,
-        "px": 6.5,
+        "px": 6.6,
         "p2": 9.25
       },
       "league": "Serie A"
@@ -491,7 +341,7 @@
       "away": "Atalanta BC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 3.33,
         "px": 3.53,
@@ -506,9 +356,9 @@
       "away": "Lecce",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 1.23,
+        "p1": 1.24,
         "px": 6.0,
         "p2": 9.75
       },
@@ -521,7 +371,7 @@
       "away": "Napoli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 6.9,
         "px": 4.75,
@@ -536,9 +386,9 @@
       "away": "Juventus",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 3.85,
+        "p1": 3.88,
         "px": 3.32,
         "p2": 1.92
       },
@@ -551,10 +401,10 @@
       "away": "AS Roma",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 5.4,
-        "px": 4.4,
+        "p1": 5.5,
+        "px": 4.45,
         "p2": 1.45
       },
       "league": "Serie A"
@@ -566,11 +416,11 @@
       "away": "Monza",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 2.22,
-        "px": 3.25,
-        "p2": 2.93
+        "p1": 2.25,
+        "px": 3.23,
+        "p2": 2.88
       },
       "league": "Serie A"
     },
@@ -581,10 +431,10 @@
       "away": "Fiorentina",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 1.68,
-        "px": 3.73,
+        "p1": 1.66,
+        "px": 3.83,
         "p2": 4.25
       },
       "league": "Serie A"
@@ -596,7 +446,7 @@
       "away": "Torino",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 1.44,
         "px": 4.15,
@@ -611,11 +461,11 @@
       "away": "Bologna",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 2.22,
-        "px": 3.6,
-        "p2": 2.7
+        "p1": 2.18,
+        "px": 3.63,
+        "p2": 2.73
       },
       "league": "Serie A"
     },
@@ -626,7 +476,7 @@
       "away": "Parma",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 1.94,
         "px": 3.32,
@@ -641,7 +491,7 @@
       "away": "Como",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 2.98,
         "px": 3.7,
@@ -656,11 +506,11 @@
       "away": "Inter Milan",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
-        "p1": 2.62,
-        "px": 3.63,
-        "p2": 2.27
+        "p1": 2.8,
+        "px": 3.68,
+        "p2": 2.13
       },
       "league": "Serie A"
     },
@@ -671,7 +521,7 @@
       "away": "Udinese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 2.13,
         "px": 3.35,
@@ -686,7 +536,7 @@
       "away": "Cagliari",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:32Z",
       "odds": {
         "p1": 1.36,
         "px": 4.6,
@@ -701,7 +551,7 @@
       "away": "Benevento",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 2.48,
         "px": 3.03,
@@ -716,7 +566,7 @@
       "away": "Carrarese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 1.77,
         "px": 3.07,
@@ -731,11 +581,11 @@
       "away": "Modena",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
-        "p1": 3.28,
-        "px": 2.77,
-        "p2": 1.94
+        "p1": 3.43,
+        "px": 2.8,
+        "p2": 1.95
       },
       "league": "Serie B"
     },
@@ -746,11 +596,11 @@
       "away": "Cremonese",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
-        "p1": 3.5,
-        "px": 2.65,
-        "p2": 1.94
+        "p1": 3.58,
+        "px": 2.7,
+        "p2": 1.97
       },
       "league": "Serie B"
     },
@@ -761,7 +611,7 @@
       "away": "Sampdoria",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 2.73,
         "px": 2.92,
@@ -776,7 +626,7 @@
       "away": "Virtus Entella",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 2.48,
         "px": 2.88,
@@ -791,11 +641,11 @@
       "away": "Empoli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
-        "p1": 1.2,
-        "px": 5.1,
-        "p2": 7.75
+        "p1": 1.21,
+        "px": 5.0,
+        "p2": 7.25
       },
       "league": "Serie B"
     },
@@ -806,7 +656,7 @@
       "away": "Hellas Verona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 4.1,
         "px": 3.2,
@@ -821,7 +671,7 @@
       "away": "US Catanzaro 1929",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 1.69,
         "px": 3.12,
@@ -836,7 +686,7 @@
       "away": "Avellino",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:15Z",
+      "updated_at": "2027-01-02T20:13:18Z",
       "odds": {
         "p1": 1.69,
         "px": 3.4,
@@ -851,11 +701,11 @@
       "away": "FSV Mainz 05",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
-        "p1": 1.58,
+        "p1": 1.57,
         "px": 4.15,
-        "p2": 4.45
+        "p2": 4.5
       },
       "league": "Bundesliga"
     },
@@ -866,7 +716,7 @@
       "away": "SC Freiburg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 2.95,
         "px": 3.5,
@@ -881,7 +731,7 @@
       "away": "Augsburg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.75,
         "px": 4.25,
@@ -896,7 +746,7 @@
       "away": "FC Schalke 04",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.51,
         "px": 4.4,
@@ -911,7 +761,7 @@
       "away": "Elversberg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.58,
         "px": 4.4,
@@ -926,7 +776,7 @@
       "away": "RB Leipzig",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 5.4,
         "px": 5.1,
@@ -941,11 +791,11 @@
       "away": "Bayern Munich",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 7.0,
-        "px": 5.75,
-        "p2": 1.28
+        "px": 5.9,
+        "p2": 1.27
       },
       "league": "Bundesliga"
     },
@@ -956,7 +806,7 @@
       "away": "Union Berlin",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.5,
         "px": 4.3,
@@ -971,10 +821,10 @@
       "away": "Bayer Leverkusen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
-        "p1": 5.5,
-        "px": 4.8,
+        "p1": 5.75,
+        "px": 5.1,
         "p2": 1.37
       },
       "league": "Bundesliga"
@@ -986,7 +836,7 @@
       "away": "VfB Stuttgart",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.56,
         "px": 4.5,
@@ -1001,7 +851,7 @@
       "away": "Borussia Dortmund",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 3.07,
         "px": 3.65,
@@ -1016,7 +866,7 @@
       "away": "Borussia Monchengladbach",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.67,
         "px": 4.0,
@@ -1031,7 +881,7 @@
       "away": "TSG Hoffenheim",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 2.52,
         "px": 3.55,
@@ -1046,7 +896,7 @@
       "away": "Eintracht Frankfurt",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 2.33,
         "px": 3.65,
@@ -1061,11 +911,11 @@
       "away": "Bayer Leverkusen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
-        "p1": 1.59,
+        "p1": 1.58,
         "px": 4.35,
-        "p2": 3.85
+        "p2": 3.88
       },
       "league": "Bundesliga"
     },
@@ -1076,7 +926,7 @@
       "away": "Hamburger SV",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:43Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 1.38,
         "px": 4.3,
@@ -1091,7 +941,7 @@
       "away": "SC Paderborn",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 2.27,
         "px": 3.45,
@@ -1106,7 +956,7 @@
       "away": "Werder Bremen",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:24:44Z",
+      "updated_at": "2027-01-02T20:14:23Z",
       "odds": {
         "p1": 2.35,
         "px": 3.42,
@@ -1121,7 +971,7 @@
       "away": "Hannover 96",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:01Z",
       "odds": {
         "p1": 1.91,
         "px": 3.23,
@@ -1136,7 +986,7 @@
       "away": "Karlsruher SC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:01Z",
       "odds": {
         "p1": 1.87,
         "px": 3.42,
@@ -1151,7 +1001,7 @@
       "away": "1. FC Heidenheim",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:01Z",
       "odds": {
         "p1": 1.7,
         "px": 3.65,
@@ -1166,7 +1016,7 @@
       "away": "FC St. Pauli",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:02Z",
       "odds": {
         "p1": 2.7,
         "px": 3.28,
@@ -1181,7 +1031,7 @@
       "away": "VfL Bochum",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:02Z",
       "odds": {
         "p1": 2.08,
         "px": 3.37,
@@ -1196,7 +1046,7 @@
       "away": "1. FC Nürnberg",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:02Z",
       "odds": {
         "p1": 1.36,
         "px": 4.8,
@@ -1211,7 +1061,7 @@
       "away": "FC Energie Cottbus",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:02Z",
       "odds": {
         "p1": 1.4,
         "px": 4.5,
@@ -1226,7 +1076,7 @@
       "away": "SV Darmstadt 98",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:23:42Z",
+      "updated_at": "2027-01-02T20:13:02Z",
       "odds": {
         "p1": 1.9,
         "px": 3.37,
@@ -1235,47 +1085,17 @@
       "league": "Bundesliga 2"
     },
     {
-      "event_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
-      "commence_time": "2027-01-02T15:15:00Z",
-      "home": "Levante",
-      "away": "Valencia",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
-      "odds": {
-        "p1": 2.65,
-        "px": 2.9,
-        "p2": 2.65
-      },
-      "league": "La Liga"
-    },
-    {
-      "event_id": "34def6f4750119856258d02831d6c9ea",
-      "commence_time": "2027-01-02T17:30:00Z",
-      "home": "Real Sociedad",
-      "away": "CA Osasuna",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
-      "odds": {
-        "p1": 1.64,
-        "px": 4.15,
-        "p2": 4.75
-      },
-      "league": "La Liga"
-    },
-    {
       "event_id": "4702c08839779282168d2aa43c5574e3",
       "commence_time": "2027-01-02T20:00:00Z",
       "home": "Espanyol",
       "away": "Barcelona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 13.0,
-        "px": 7.5,
-        "p2": 1.17
+        "p1": 35.0,
+        "px": 14.0,
+        "p2": 1.05
       },
       "league": "La Liga"
     },
@@ -1286,11 +1106,11 @@
       "away": "Sevilla",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 1.86,
-        "px": 3.83,
-        "p2": 3.55
+        "p1": 1.88,
+        "px": 3.78,
+        "p2": 3.5
       },
       "league": "La Liga"
     },
@@ -1301,7 +1121,7 @@
       "away": "Getafe",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.08,
         "px": 9.25,
@@ -1316,10 +1136,10 @@
       "away": "Athletic Bilbao",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 4.15,
-        "px": 4.15,
+        "p1": 4.0,
+        "px": 4.35,
         "p2": 1.67
       },
       "league": "La Liga"
@@ -1331,11 +1151,11 @@
       "away": "Elche CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 2.42,
+        "p1": 2.4,
         "px": 3.42,
-        "p2": 2.67
+        "p2": 2.68
       },
       "league": "La Liga"
     },
@@ -1346,11 +1166,11 @@
       "away": "Deportivo La Coruña",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.88,
-        "px": 3.4,
-        "p2": 3.95
+        "px": 3.38,
+        "p2": 3.93
       },
       "league": "La Liga"
     },
@@ -1361,11 +1181,11 @@
       "away": "Alavés",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.61,
-        "px": 3.9,
-        "p2": 4.45
+        "px": 4.05,
+        "p2": 4.7
       },
       "league": "La Liga"
     },
@@ -1376,7 +1196,7 @@
       "away": "Getafe",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 2.43,
         "px": 2.95,
@@ -1391,10 +1211,10 @@
       "away": "Real Racing Club de Santander",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.18,
-        "px": 6.75,
+        "px": 6.6,
         "p2": 10.0
       },
       "league": "La Liga"
@@ -1406,7 +1226,7 @@
       "away": "Rayo Vallecano",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 2.22,
         "px": 3.25,
@@ -1421,11 +1241,11 @@
       "away": "Levante",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.05,
         "px": 10.25,
-        "p2": 19.75
+        "p2": 20.0
       },
       "league": "La Liga"
     },
@@ -1436,11 +1256,11 @@
       "away": "Real Sociedad",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 2.22,
-        "px": 3.45,
-        "p2": 2.8
+        "p1": 2.23,
+        "px": 3.42,
+        "p2": 2.78
       },
       "league": "La Liga"
     },
@@ -1451,7 +1271,7 @@
       "away": "Real Betis",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 2.82,
         "px": 3.42,
@@ -1466,7 +1286,7 @@
       "away": "Málaga",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.58,
         "px": 3.78,
@@ -1481,11 +1301,11 @@
       "away": "Villarreal",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 1.87,
-        "px": 3.58,
-        "p2": 3.25
+        "p1": 1.89,
+        "px": 3.68,
+        "p2": 3.33
       },
       "league": "La Liga"
     },
@@ -1496,10 +1316,10 @@
       "away": "Barcelona",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
-        "p1": 8.5,
-        "px": 6.0,
+        "p1": 9.0,
+        "px": 6.4,
         "p2": 1.2
       },
       "league": "La Liga"
@@ -1511,7 +1331,7 @@
       "away": "Celta Vigo",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:48Z",
+      "updated_at": "2027-01-02T20:14:10Z",
       "odds": {
         "p1": 1.81,
         "px": 3.28,
@@ -1520,47 +1340,17 @@
       "league": "La Liga"
     },
     {
-      "event_id": "43bc230437ade11938c5728369187b26",
-      "commence_time": "2027-01-02T15:15:00Z",
-      "home": "Girona FC",
-      "away": "Sabadell FC",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
-      "odds": {
-        "p1": 2.07,
-        "px": 2.85,
-        "p2": 3.27
-      },
-      "league": "La Liga 2"
-    },
-    {
-      "event_id": "d7939407193e41593b064847154bcb03",
-      "commence_time": "2027-01-02T17:30:00Z",
-      "home": "Real Valladolid CF",
-      "away": "Burgos CF",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
-      "odds": {
-        "p1": 1.76,
-        "px": 3.35,
-        "p2": 3.98
-      },
-      "league": "La Liga 2"
-    },
-    {
       "event_id": "09a1643e0495950789e13e32525a42da",
       "commence_time": "2027-01-02T20:00:00Z",
       "home": "Granada CF",
       "away": "Almería",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 2.42,
-        "px": 3.1,
-        "p2": 2.62
+        "p1": 2.55,
+        "px": 2.83,
+        "p2": 2.55
       },
       "league": "La Liga 2"
     },
@@ -1571,11 +1361,11 @@
       "away": "Andorra CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 1.7,
-        "px": 3.9,
-        "p2": 3.4
+        "p1": 1.71,
+        "px": 3.85,
+        "p2": 3.37
       },
       "league": "La Liga 2"
     },
@@ -1586,7 +1376,7 @@
       "away": "Albacete",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 2.4,
         "px": 3.15,
@@ -1601,10 +1391,10 @@
       "away": "CD Castellón",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 3.68,
-        "px": 3.35,
+        "p1": 3.47,
+        "px": 3.5,
         "p2": 1.76
       },
       "league": "La Liga 2"
@@ -1616,7 +1406,7 @@
       "away": "Tenerife",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 1.93,
         "px": 3.02,
@@ -1631,11 +1421,11 @@
       "away": "Sporting Gijón",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 1.64,
-        "px": 3.35,
-        "p2": 4.0
+        "px": 3.42,
+        "p2": 4.25
       },
       "league": "La Liga 2"
     },
@@ -1646,7 +1436,7 @@
       "away": "Celta Fortuna",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 1.58,
         "px": 3.5,
@@ -1661,7 +1451,7 @@
       "away": "AD Ceuta FC",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 1.49,
         "px": 3.6,
@@ -1676,11 +1466,11 @@
       "away": "Real Valladolid CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 2.05,
-        "px": 2.9,
-        "p2": 3.08
+        "p1": 1.91,
+        "px": 2.95,
+        "p2": 3.37
       },
       "league": "La Liga 2"
     },
@@ -1691,7 +1481,7 @@
       "away": "Granada CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:37Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
         "p1": 2.83,
         "px": 3.2,
@@ -1700,94 +1490,49 @@
       "league": "La Liga 2"
     },
     {
-      "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
-      "commence_time": "2027-01-02T15:00:00Z",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
+      "event_id": "4b8bf48f86902f91b0b888b62b93714c",
+      "commence_time": "2027-01-09T15:15:00Z",
+      "home": "Albacete",
+      "away": "Andorra CF",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 1.27,
-        "px": 4.7,
-        "p2": 11.0
+        "p1": 2.02,
+        "px": 3.23,
+        "p2": 2.83
       },
-      "league": "Premier League"
+      "league": "La Liga 2"
     },
     {
-      "event_id": "65fb374c9824e5fc73c075002d5bf2d9",
-      "commence_time": "2027-01-02T15:00:00Z",
-      "home": "Brentford",
-      "away": "Crystal Palace",
+      "event_id": "97e9adbf5ce39bdb0cb3675b1fd5423e",
+      "commence_time": "2027-01-09T17:30:00Z",
+      "home": "Almería",
+      "away": "Las Palmas",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 2.85,
-        "px": 3.25,
-        "p2": 2.25
+        "p1": 1.49,
+        "px": 3.7,
+        "p2": 4.6
       },
-      "league": "Premier League"
+      "league": "La Liga 2"
     },
     {
-      "event_id": "0adfaae378e6b3c226a470a9b771409e",
-      "commence_time": "2027-01-02T15:00:00Z",
-      "home": "Liverpool",
-      "away": "Coventry City",
+      "event_id": "3764ef7f36156d1ce1cf9bf931749f5a",
+      "commence_time": "2027-01-09T17:30:00Z",
+      "home": "Mallorca",
+      "away": "Oviedo",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:17Z",
       "odds": {
-        "p1": 1.27,
-        "px": 5.0,
-        "p2": 9.0
+        "p1": 1.62,
+        "px": 3.23,
+        "p2": 4.3
       },
-      "league": "Premier League"
-    },
-    {
-      "event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
-      "commence_time": "2027-01-02T15:00:00Z",
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
-      "odds": {
-        "p1": 1.97,
-        "px": 2.85,
-        "p2": 4.1
-      },
-      "league": "Premier League"
-    },
-    {
-      "event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
-      "commence_time": "2027-01-02T15:00:00Z",
-      "home": "Sunderland",
-      "away": "Hull City",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
-      "odds": {
-        "p1": 1.95,
-        "px": 2.68,
-        "p2": 4.7
-      },
-      "league": "Premier League"
-    },
-    {
-      "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
-      "commence_time": "2027-01-02T17:30:00Z",
-      "home": "Bournemouth",
-      "away": "Aston Villa",
-      "bookmaker": "Betclic (FR)",
-      "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
-      "odds": {
-        "p1": 2.13,
-        "px": 3.65,
-        "p2": 3.13
-      },
-      "league": "Premier League"
+      "league": "La Liga 2"
     },
     {
       "event_id": "6776264263d5e568f589adf3611aea7b",
@@ -1796,11 +1541,11 @@
       "away": "Newcastle United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
         "p1": 1.72,
         "px": 3.95,
-        "p2": 4.1
+        "p2": 4.05
       },
       "league": "Premier League"
     },
@@ -1811,11 +1556,11 @@
       "away": "Tottenham Hotspur",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 1.64,
-        "px": 4.0,
-        "p2": 4.5
+        "p1": 1.63,
+        "px": 4.05,
+        "p2": 4.55
       },
       "league": "Premier League"
     },
@@ -1826,11 +1571,11 @@
       "away": "Brentford",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 1.49,
-        "px": 4.25,
-        "p2": 5.25
+        "p1": 1.45,
+        "px": 4.4,
+        "p2": 5.5
       },
       "league": "Premier League"
     },
@@ -1841,11 +1586,11 @@
       "away": "Aston Villa",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 2.95,
-        "px": 3.43,
-        "p2": 2.13
+        "p1": 3.15,
+        "px": 3.45,
+        "p2": 2.03
       },
       "league": "Premier League"
     },
@@ -1856,11 +1601,11 @@
       "away": "Bournemouth",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
         "p1": 1.64,
         "px": 3.88,
-        "p2": 4.25
+        "p2": 4.3
       },
       "league": "Premier League"
     },
@@ -1871,11 +1616,11 @@
       "away": "Hull City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 1.52,
-        "px": 3.88,
-        "p2": 5.4
+        "p1": 1.55,
+        "px": 3.83,
+        "p2": 5.25
       },
       "league": "Premier League"
     },
@@ -1886,11 +1631,11 @@
       "away": "Liverpool",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 4.75,
-        "px": 3.9,
-        "p2": 1.58
+        "p1": 4.8,
+        "px": 3.93,
+        "p2": 1.57
       },
       "league": "Premier League"
     },
@@ -1901,7 +1646,7 @@
       "away": "Chelsea",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
         "p1": 4.0,
         "px": 3.75,
@@ -1916,11 +1661,11 @@
       "away": "Coventry City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 2.12,
+        "p1": 2.13,
         "px": 3.4,
-        "p2": 2.98
+        "p2": 2.97
       },
       "league": "Premier League"
     },
@@ -1931,11 +1676,11 @@
       "away": "Tottenham Hotspur",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 3.35,
-        "px": 3.4,
-        "p2": 1.97
+        "p1": 3.33,
+        "px": 3.43,
+        "p2": 1.96
       },
       "league": "Premier League"
     },
@@ -1946,11 +1691,11 @@
       "away": "Manchester City",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 2.95,
+        "p1": 2.97,
         "px": 3.48,
-        "p2": 2.12
+        "p2": 2.1
       },
       "league": "Premier League"
     },
@@ -1961,11 +1706,11 @@
       "away": "Newcastle United",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
-        "p1": 1.87,
+        "p1": 1.88,
         "px": 3.75,
-        "p2": 3.35
+        "p2": 3.32
       },
       "league": "Premier League"
     },
@@ -1976,7 +1721,7 @@
       "away": "Everton",
       "bookmaker": "Betclic (FR)",
       "bookmaker_key": "betclic_fr",
-      "updated_at": "2027-01-02T15:25:31Z",
+      "updated_at": "2027-01-02T20:14:51Z",
       "odds": {
         "p1": 3.05,
         "px": 3.23,
